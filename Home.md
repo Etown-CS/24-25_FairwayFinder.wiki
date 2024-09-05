@@ -5,17 +5,20 @@ Welcome to **FairwayFinder**! Your one-stop-shop for finding the best deals on g
 ## Table of Contents
 
 - [Introduction](#introduction)
+- [Contributing](#contributing)
 - [Features](#features)
 - [Technologies Used](#technologies-used)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Contributing](#contributing)
 - [License](#license)
 - [Contact](#contact)
 
 ## Introduction
 
 Fore! Welcome to FairwayFinder, the website that swings into action to help you find the best prices on golf clubs and other gear. By searching through multiple popular websites, we ensure you get the best deals without breaking a sweat.
+
+## Contributing
+- **Contributors:** Tanner Wetzel, Phillip Goldberg and Sam Huhn
 
 ## Features
 
