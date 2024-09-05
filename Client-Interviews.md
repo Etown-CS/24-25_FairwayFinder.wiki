@@ -1,4 +1,4 @@
-# Client Introductions and Interviews
+<img style="width:auto;height:100px;" src="https://pbgmidi.tech/cs401/client-icon.png"/> <h1># Client Introductions and Interviews</h1>
 
 ## Overview
 This page provides an introduction to our key clients and includes a set of interview questions to gain insights into their experience, needs, and feedback.
