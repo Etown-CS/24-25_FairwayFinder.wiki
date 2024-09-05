@@ -1,4 +1,4 @@
-<img style="width:auto;height:100px;" src="https://pbgmidi.tech/cs401/golf-icon.png"/> <span style="font-size:24px;font-weight:bold;">FairwayFinder Wiki</span>
+<img style="width:auto;height:100px;" src="https://pbgmidi.tech/cs401/golf-icon.png"/> <span style="font-size:100px;font-weight:bold;">FairwayFinder Wiki</span>
 
 Welcome to **FairwayFinder**! Your one-stop-shop for finding the best deals on golf clubs and gear. Whether you're a seasoned pro or just teeing off, we've got you covered.
 
