@@ -33,21 +33,4 @@ FairwayFinder is built using a modern tech stack to ensure performance and scala
 - **JavaScript:** The backbone of our interactive features.
 - **HTML5 & CSS:** Crafting a responsive and visually appealing design.
 
-```json
-{
-  "name": "fairway-finder",
-  "version": "1.0.0",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "serve": "vite preview"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
-  },
-  "devDependencies": {
-    "vite": "^4.0.0"
-  }
-}
 
