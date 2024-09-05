@@ -8,7 +8,9 @@ This page provides an introduction to our key clients and includes a set of inte
 ## Clients
 
 ### Client 1: **[Client Name]**
-- **Introduction**: [Brief introduction about the client, including relevant background information, relationship with your service, and key highlights.]
+- **Name**: [Client's Name]
+- **Position**: [Client's Position]
+- **Company**: [Client's Company]
 
 #### Interview with [Client Name]
 
@@ -30,7 +32,9 @@ This page provides an introduction to our key clients and includes a set of inte
 ---
 
 ### Client 2: **[Client Name]**
-- **Introduction**: [Brief introduction about the client, including relevant background information, relationship with your service, and key highlights.]
+- **Name**: [Client's Name]
+- **Position**: [Client's Position]
+- **Company**: [Client's Company]
 
 #### Interview with [Client Name]
 
@@ -52,7 +56,9 @@ This page provides an introduction to our key clients and includes a set of inte
 ---
 
 ### Client 3: **[Client Name]**
-- **Introduction**: [Brief introduction about the client, including relevant background information, relationship with your service, and key highlights.]
+- **Name**: [Client's Name]
+- **Position**: [Client's Position]
+- **Company**: [Client's Company]
 
 #### Interview with [Client Name]
 
