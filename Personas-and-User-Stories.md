@@ -52,4 +52,5 @@ As a golfer who plays and looks for golf gear at least 3-4 times per week, I wou
 - **Cole Hamon**
 
 ## <small>User Story 5:</small>  
-As a student who golfs 3+ times per week, I would like a website that makes sure the retailer is a verified source that will not scam you. I definitely want specific search criteria that can filter not only by manufacturer but also within manufacturers (club models, drivers, putters, irons, etc.).  
+As a student who golfs 3+ times per week, I would like a website that makes sure the retailer is a verified source that will not scam you. I definitely want specific search criteria that can filter not only by manufacturer but also within manufacturers (club models, drivers, putters, irons, etc.).
+  - **Zach Clapper**
