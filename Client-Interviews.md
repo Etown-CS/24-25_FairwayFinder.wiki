@@ -1,4 +1,5 @@
-<img style="width:auto;height:100px;" src="https://pbgmidi.tech/cs401/client-icon.png"/> <h1>Client Introductions and Interviews</h1>
+<img style="width:auto;height:100px;" src="https://pbgmidi.tech/cs401/client-icon.png"/> 
+<h1>Client Introductions and Interviews</h1>
 
 ## Overview
 This page provides an introduction to our key clients and includes a set of interview questions to gain insights into their experience, needs, and feedback.
@@ -12,21 +13,33 @@ This page provides an introduction to our key clients and includes a set of inte
 - **Position**: [Client's Position]
 - **Company**: [Client's Company]
 
-#### Interview with [Client Name]
+#### Interview with [Dylan Poalucci]
 
-1. **What challenges were you facing before working with us?**
+1. **What is your current student status?**
    - *Client's response*:
    
-2. **How has our solution helped you achieve your goals?**
+2. **How regularly do you golf?**
    - *Client's response*:
    
-3. **What do you like most about our service?**
+3. **How often do you shop for golf clubs?**
    - *Client's response*:
    
-4. **Is there anything you believe we can improve upon?**
+4. **What is your primary method for buying golf clubs?**
    - *Client's response*:
    
-5. **Would you recommend our service to others, and if so, why?**
+5. **Have you ever or would you consider buying clubs online?**
+   - *Client's response*:
+
+6. **Would you find a website to search multiple sites for deals on clubs to be useful?**
+   - *Client's response*:
+
+7. **How important is it to you to compare prices across different retailers?**
+   - *Client's response*:
+
+8. **What is the reason for your answer in the previous question?**
+   - *Client's response*:
+
+9. **What features might you want to see in a website that compares prices across different retailers? (Filtering search results, a recommended products page, personalized content, etc.)**
    - *Client's response*:
 
 ---
@@ -38,19 +51,31 @@ This page provides an introduction to our key clients and includes a set of inte
 
 #### Interview with [Client Name]
 
-1. **What challenges were you facing before working with us?**
+1. **What is your current student status?**
    - *Client's response*:
    
-2. **How has our solution helped you achieve your goals?**
+2. **How regularly do you golf?**
    - *Client's response*:
    
-3. **What do you like most about our service?**
+3. **How often do you shop for golf clubs?**
    - *Client's response*:
    
-4. **Is there anything you believe we can improve upon?**
+4. **What is your primary method for buying golf clubs?**
    - *Client's response*:
    
-5. **Would you recommend our service to others, and if so, why?**
+5. **Have you ever or would you consider buying clubs online?**
+   - *Client's response*:
+
+6. **Would you find a website to search multiple sites for deals on clubs to be useful?**
+   - *Client's response*:
+
+7. **How important is it to you to compare prices across different retailers?**
+   - *Client's response*:
+
+8. **What is the reason for your answer in the previous question?**
+   - *Client's response*:
+
+9. **What features might you want to see in a website that compares prices across different retailers? (Filtering search results, a recommended products page, personalized content, etc.)**
    - *Client's response*:
 
 ---
@@ -62,19 +87,31 @@ This page provides an introduction to our key clients and includes a set of inte
 
 #### Interview with [Client Name]
 
-1. **What challenges were you facing before working with us?**
+1. **What is your current student status?**
    - *Client's response*:
    
-2. **How has our solution helped you achieve your goals?**
+2. **How regularly do you golf?**
    - *Client's response*:
    
-3. **What do you like most about our service?**
+3. **How often do you shop for golf clubs?**
    - *Client's response*:
    
-4. **Is there anything you believe we can improve upon?**
+4. **What is your primary method for buying golf clubs?**
    - *Client's response*:
    
-5. **Would you recommend our service to others, and if so, why?**
+5. **Have you ever or would you consider buying clubs online?**
+   - *Client's response*:
+
+6. **Would you find a website to search multiple sites for deals on clubs to be useful?**
+   - *Client's response*:
+
+7. **How important is it to you to compare prices across different retailers?**
+   - *Client's response*:
+
+8. **What is the reason for your answer in the previous question?**
+   - *Client's response*:
+
+9. **What features might you want to see in a website that compares prices across different retailers? (Filtering search results, a recommended products page, personalized content, etc.)**
    - *Client's response*:
 
 ---
