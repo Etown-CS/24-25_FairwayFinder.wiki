@@ -29,7 +29,7 @@ We will integrate bootstrap CSS library to enhance our UI and its functionality.
 ## Package Manager:
 
 ### NPM
-Default package manager for Node.js. Allows for easy install, sharing, and management of JavaScript packages and dependencies.
+Default package manager for Node.js. Allows for easy install, sharing, and management of JavaScript packages and dependencies. [https://www.npmjs.com/](https://www.npmjs.com/)
 
 ---
 
