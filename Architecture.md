@@ -1,7 +1,3 @@
-# Project Overview
-
-This project aims to scrape and parse golf product data from various store websites, then store and query this data using a MongoDB database. We will present this data on a React front-end with an integrated API.
-
 ## Frameworks, Libraries, and Tools Used
 
 ### Playwright
