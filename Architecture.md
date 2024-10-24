@@ -1,13 +1,13 @@
 # Frameworks, Libraries, and Tools Used:
 
 ### Playwright
-For screenshots and navigating websites
+For screenshots and navigating websites.
 
 ### OpenAI API
-For parsing data and converting it to JSON formatting
+For parsing data and converting it to JSON formatting.
 
 ### Tesseract.js
-For reading website screenshots using Optical Character Recognition
+For reading website screenshots using Optical Character Recognition.
 
 ### MongoDB (Atlas)
 Our MongoDB database is hosted on the cloud and we are inserting JSON golf data into the database and we will eventually be querying that data for our API.
