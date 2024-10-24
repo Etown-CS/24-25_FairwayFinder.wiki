@@ -1,57 +1,66 @@
-## Frameworks, Libraries, and Tools Used
+# Frameworks, Libraries, and Tools Used:
 
 ### Playwright
-- **Purpose**: For screenshots and navigating websites.
-- **Usage**: We use Playwright to automate website navigation and take screenshots of the web pages for data extraction.
+For screenshots and navigating websites
 
 ### OpenAI API
-- **Purpose**: Parsing data and converting it to JSON format.
-- **Usage**: OpenAI API is used to process the extracted data and generate structured JSON that can be stored in the database.
+For parsing data and converting it to JSON formatting
 
 ### Tesseract.js
-- **Purpose**: Optical Character Recognition (OCR).
-- **Usage**: Tesseract.js reads text from the website screenshots to extract relevant information from the images.
+For reading website screenshots using Optical Character Recognition
 
 ### MongoDB (Atlas)
-- **Purpose**: Cloud-based database solution.
-- **Usage**: We use MongoDB Atlas to store and manage the JSON golf data. The data will later be queried via the API to return results based on user requests.
+Our MongoDB database is hosted on the cloud and we are inserting JSON golf data into the database and we will eventually be querying that data for our API.
 
 ### React
-- **Purpose**: Front-end development.
-- **Usage**: We use React to build the user interface for presenting golf product data and interacting with the database.
+Our main front end language that we are using to construct our User Interface.
 
 ### Vite
-- **Purpose**: Local development server.
-- **Usage**: Vite is used for efficient local development and testing of the React front-end.
+Local development JavaScript server that we are using for development and testing.
 
 ### Feathers
-- **Purpose**: Back-end integration.
-- **Usage**: Feathers will connect the React front-end with MongoDB, making it easy to query the database and interact with the stored data.
+We will be using feathers to integrate our MongoDB database on our React front-end so that we can easily connect to it.
 
 ### Bootstrap
-- **Purpose**: Front-end styling and UI functionality.
-- **Usage**: We integrate the Bootstrap CSS library to enhance the UI and provide responsive and user-friendly components.
+We will integrate bootstrap CSS library to enhance our UI and its functionality.
 
 ---
 
-## Package Manager
+## Package Manager:
 
 ### NPM
-- **Purpose**: Node.js package manager.
-- **Usage**: NPM is used to install, share, and manage JavaScript packages and dependencies throughout the project.
+Default package manager for Node.js. Allows for easy install, sharing, and management of JavaScript packages and dependencies.
 
 ---
 
-## Team Contributions and Responsibilities
+## Team Contributions/Responsibilities:
 
 ### Phillip
-- **Role**: Web Crawler / Data Parsing
-- **Responsibilities**: Responsible for web crawling, scraping data from store websites, and parsing the data before it gets stored in the database.
+I will be mainly responsible for web crawling, scraping data from store sites and parsing data before it gets stored.
 
 ### Tanner
-- **Role**: Front-End Developer
-- **Responsibilities**: Primarily focused on front-end development, including styling, formatting, routing, and client setup.
+I will be responsible mostly for the front-end development (style, format, routing, client setup).
 
 ### Sam
-- **Role**: Back-End Developer / Database Manager
-- **Responsibilities**: Responsible for the back-end, ensuring that the MongoDB database is queried correctly and returns relevant golf results to the user.
+I will be mainly responsible for the back-end database work and ensuring that the database is queried properly to filter golf results when returned to the user.
+
+---
+
+## Deployment Plan:
+
+We are thinking about a few options but heavily considering hosting the site on github.io. We do not have a concrete plan for automation tools beyond Playwright yet.
+
+---
+
+## URL Documentation:
+We do not have a set URL yet, however we currently have the `/search`, `/sell`, `/about`, and `/more` suffixes.
+
+---
+
+## REST API Documentation:
+N/A yet
+
+---
+
+## Database Schema:
+N/A yet
