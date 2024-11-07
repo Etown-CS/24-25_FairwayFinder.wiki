@@ -48,7 +48,7 @@ I will be mainly responsible for the back-end database work and ensuring that th
 
 ## Deployment Plan:
 
-We are thinking about a few options but heavily considering hosting the site on github.io. We do not have a concrete plan for automation tools beyond Playwright yet.
+We are thinking about a few options but heavily considering hosting the site on google cloud run. We are also thinking about possibly using Google Cloud Computer Engine for running the server-side web scraping.
 
 ---
 
@@ -58,9 +58,9 @@ We do not have a set URL yet, however we currently have the `/search`, `/sell`, 
 ---
 
 ## REST API Documentation:
-N/A yet
+We plan on integrating the Feathers API into our project in order to make the process of accessing our mongoDB database easier.
 
 ---
 
 ## Database Schema:
-N/A yet
+Right now, we have 1 cluster in our mongoDB database that we named GolfData. Each entry in our cluster is a specific golf item that includes the price of the item, the website the deal was found on, a brand name, and a product title.  
